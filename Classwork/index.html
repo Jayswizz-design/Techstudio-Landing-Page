@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<title>Document</title>
+
+</head>
+<body>
+    <h1 class="text-3xl font-bold underline">Hello World</h1>
+    <!-- <h1 class="text-3xl font-bold underline">
+      Hello world!
+    </h1>
+    <h1>Hello</h1> -->
+    <!-- Typography Utilities
+    Tailwind provides classes for font size, weight, line height, letter spacing, and more. -->
+    <!-- example
+    <p class="text-xs">Extra small</p>
+    <p class="text-sm">Small text</p>
+    <p class="text-base">Normal text</p>
+    <p class="text-lg">large and semi bold text</p>
+    <p class="text-xl">Extra large and bold text</p>
+    <p class="text-2xl">Lorem ipsum dolor sit amet.</p>
+    <p class="text-3xl">Lorem ipsum dolor sit amet.</p>
+    <p class="text-4xl">Lorem ipsum dolor sit amet.</p>
+    <p class="text-5xl">Lorem ipsum dolor sit amet.</p>
+    <p class="text-6xl">Lorem ipsum dolor sit amet.</p>
+    <p class="text-7xl">Lorem ipsum dolor sit amet.</p> -->
+    <!-- <p class="text-[400px]">Lorem, ipsum dolor.</p> -->
+    <!-- <p class="italic">Italic text</p> -->
+     <!-- Color Utilities
+
+Tailwind offers color utilities for text, background, and borders.
+ Colors in Tailwind CSS
+Tailwind provides a wide range of predefined colors that you can use for text, backgrounds, borders, and more.
+
+Color Naming Convention
+Tailwind color classes follow this pattern: 
+{property}-{color}-{shade}
+
+For example:
+
+text-red-500 → Sets text color to medium red.
+
+bg-blue-300 → Sets background color to light blue.
+
+border-green-700 → Sets border color to dark green.
+
+Available Colors
+Tailwind provides a variety of colors like:
+
+red, blue, green, yellow, pink, purple, indigo, gray, slate, zinc, neutral, stone, lime, emerald, cyan, sky, violet, amber, teal, rose, and more.
+
+Each color comes in shades from 50 to 950, where:
+
+50 is the lightest shade.
+
+900/950 is the darkest shade. -->
+
+<!-- example -->
+
+<!-- 1. Using Text Colors -->
+ <!-- <p class="text-red-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, ad!</p>
+ <p class="text-yellow-700">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reprehenderit, quis.</p> -->
+
+
+ <!-- 2. Background Colors in Tailwind CSS
+Tailwind allows you to set background colors using the bg-{color}-{shade} class.
+
+Example: Using Background Colors
+<p class="bg-green-950 text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, totam.</p>
+<p class="bg-pink-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, totam.</p>
+<p class="bg-stone-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, totam.</p> -->
+
+<!-- 
+3. Spacing Utilities (Margin & Padding)
+Tailwind provides spacing utilities to control margin and padding.
+
+m-{size} → Sets margin
+
+p-{size} → Sets padding
+
+Spacing Values
+Size	Pixels
+m-0	0px
+m-1	4px
+m-2	8px
+m-4	16px
+m-8	32px
+m-16	64px
+m-auto	Auto margin (centers an element)
+
+Spacing Values
+Size	Pixels
+p-0	0px
+p-1	4px
+p-2	8px
+p-4	16px
+p-8	32px
+p-16	64px -->
+
+<!-- Example: Margin & Padding -->
+<!-- <div class="bg-yellow-500  pt-7 mx-9 ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, iste.</div>
+<div class="bg-purple-300 m-8 p-19">Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde eligendi eos odio dicta. Soluta sit vero omnis quibusdam excepturi minus!</div> -->
+
+
+<!-- Border Utilities
+
+Define border widths, styles, and rounded corners. -->
+<!-- example -->
+<!-- <div class="border border-gray-700 border-6 rounded-r-xl">
+    Lorem ipsum dolor sit amet.
+</div>
+<div class="border-4 border-red-600 rounded p-8 my-4">
+    Lorem ipsum dolor sit amet.
+</div> -->
+
+
+<!-- Height & Width Utilities in Tailwind CSS
+Tailwind provides utility classes to control the height (h-{value}) and width (w-{value}) of elements. These classes allow you to set specific sizes or make elements responsive.
+
+1. Width Utilities (w-{value})
+You can set an element's width using predefined values, percentages, fractions, or full-screen sizes. -->
+
+<!-- 1.1 Predefined Widths(px)
+<div class="w-10 bg-blue-300">Lorem ipsum dolor sit amet.</div>
+<div class="w-20 bg-green-300">Lorem ipsum dolor sit amet.
+</div>
+<div class="w-40 bg-yellow-300">Lorem ipsum dolor sit amet.
+</div>
+
+1.2 Full-Width & Auto
+<div class="w-full bg-red-300">Lorem ipsum dolor sit amet.</div>
+<div class="w-auto bg-green-500">Lorem ipsum dolor sit amet.</div>
+w-full → The element takes 100% of the container width.
+
+w-auto → The width adjusts based on content. -->
+
+<!-- 1.3 Fractional Widths
+<div class="bg-pink-50 w-1/2">lorem3</div>
+<div class="bg-red-300 w-1/3">lorem3</div>
+<div class="bg-blue-300 w-1/4">lorem3</div>
+w-1/2 → 50% width
+
+w-1/3 → 33.33% width
+
+w-1/4 → 25% width -->
+
+<!-- 1.4 screen-based widths -->
+ <!-- <div class="w-screen bg-teal-300">full-screen</div>
+ w-screen → The width becomes 100vw (viewport width). -->
+
+ <!-- 1.5  Max & Min Width-->
+  <!-- <div class="max-w-[30px] bg-gray-300">max width medium</div>
+  <div class="min-w-[200px] bg-yellow-300">max width medium</div>
+max-w-[30px] → Limits the width to a max of 30px.
+
+min-w-[200px] → Ensures the width never goes below 200px. -->
+
+<!-- 2. Height Utilities (h-{value})
+Just like width, you can define heights using fixed values, full-height, screen height, or fractions.
+
+
+2.1 Predefined Heights
+<div class="h-10 bg-blue-500">Lorem ipsum dolor sit amet.</div>
+<div class="h-20 bg-red-500">Lorem ipsum dolor sit amet.</div>
+Heights follow the same 4px scale as widths.
+
+h-1 = 4px, h-2 = 8px, h-10 = 40px, etc. -->
+<!-- 
+2.2 Full-Height & Auto
+<div class="h-full bg-purple-300">Lorem ipsum dolor sit amet.</div>
+<span class="h-auto bg-yellow-500">Lorem ipsum dolor sit amet.</span>
+h-full → Element fills 100% of its container.
+
+h-auto → Element height adjusts to content. -->
+
+<!-- 2.3 Screen-Based Heights
+<div class="h-screen bg-pink-500">Lorem ipsum dolor sit amet.</div>
+h-screen → The element fills the full screen height (100vh). -->
+
+<!-- 2.4 Min & Max Heights
+<div class="min-h-[200px] bg-gray-500">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam, sunt.</div> -->
+<!-- <div class="max-h-[400px] bg-indigo-500">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste, dolore!</div> -->
+
+<!-- 3. Responsive Height & Width
+Tailwind allows you to make widths and heights responsive using breakpoints. -->
+<!-- 
+mobile (default)
+sm (small )
+md (tablet)
+lg (lg)
+  -->
+<!-- widths -->
+  <!-- <div  class="w-full md:w-1/2 lg:w-1/4 bg-blue-300 md:text-2xl lg:text-6xl">Lorem, ipsum dolor.</div> -->
+
+  height
+
+  <div class="h-20 md:h-70 lg:h-100 xl:h-96 bg-red-500">
+    responsive heights
+  </div>
+
+  <!-- Summary
+Utility Class	Description
+w-{size}	Fixed width (e.g., w-10, w-40)
+w-full	Full width (100%)
+w-auto	Auto width (based on content)
+w-1/2, w-1/3	Fractional width
+w-screen	Full viewport width (100vw)
+h-{size}	Fixed height (e.g., h-10, h-40)
+h-full	Full height (100%)
+h-screen	Full viewport height (100vh)
+max-w-{size}, max-h-{size}	Limits maximum width/height
+min-w-{size}, min-h-{size}	Ensures minimum width/height
+sm:w-{size}, md:w-{size}	Responsive width
+sm:h-{size}, md:h-{size}	Responsive height -->
+
+<!-- 
+Customizing Tailwind CSS with Square Bracket Notation ([value])
+Tailwind CSS allows you to use arbitrary values inside square brackets ([value]) to apply styles beyond its default utility classes. This is useful when:
+
+
+<div class="bg-[url('https://media.istockphoto.com/id/814423752/photo/eye-of-model-with-colorful-art-make-up-close-up.jpg?s=612x612&w=0&k=20&c=l15OdMWjgCKycMMShP8UK94ELVlEGvt7GmB_esHWPYE=')] h-[50vh] w-[300px] border-[rgb(0,255,0)] border-4 rounded-[50px]">
+    custom background image
+</div>
+<div>
+
+</div> -->
+
+
+
+<!-- 3.1 Flexbox Utilities
+<div class="flex justify-center items-center min-h-screen gap-[70px]">
+    <div class="p-2 bg-red-300">Flex Item 1</div>
+  <div class="p-2 bg-blue-300">Flex Item 2</div>
+  <div class="p-2 bg-green-300">Flex Item 3</div>
+</div>
+
+•	flex activates Flexbox.
+	•	justify-between distributes items with space between.
+	•	items-center vertically centers items. -->
+
+
+<!-- Flexbox Utility Classes in Tailwind CSS
+Tailwind CSS provides a powerful set of Flexbox utility classes to help you create responsive and flexible layouts with ease. Flexbox is perfect for aligning, distributing, and positioning elements inside a container.
+
+1. Enabling Flexbox (flex)
+To use Flexbox, apply the flex class to a container. -->
+<!-- <div class="flex bg-gray-300 p-4">
+  <div class="bg-red-500 p-4">Item 1</div>
+  <div class="bg-blue-500 p-4">Item 2</div>
+  <div class="bg-green-500 p-4">Item 3</div>
+</div>
+
+2. Changing Flex Direction (flex-row, flex-col)
+By default, flex items are arranged in a row. You can change this using:
+Class	Description
+flex-row	Default (items in a row)
+flex-col	Stack items in a column
+flex-row-reverse	Reverse row direction
+flex-col-reverse	Reverse column direction
+
+<div class="flex flex-col bg-gray-300 p-4">
+  <div class="bg-red-500 p-4">Item 1</div>
+  <div class="bg-blue-500 p-4">Item 2</div>
+  <div class="bg-green-500 p-4">Item 3</div>
+</div> -->
+
+
+<!-- 3. Controlling Alignment (justify-* and items-*)
+Flexbox allows you to align items horizontally and vertically easily.
+Horizontal Alignment (justify-*)
+Class	Description
+justify-start	Align items to the left (default)
+justify-center	Center items horizontally
+justify-end	Align items to the right
+justify-between	Space evenly (first & last items at edges)
+justify-around	Space evenly (with some padding)
+justify-evenly	Space equally between items
+Example: Center Items Horizontally -->
+
+<!-- <div class="flex justify-center bg-gray-300 p-4">
+  <div class="bg-red-500 p-4">Item 1</div>
+  <div class="bg-blue-500 p-4">Item 2</div>
+  <div class="bg-green-500 p-4">Item 3</div>
+</div> -->
+
+<!-- 3.2 Vertical Alignment (items-*)
+Class	Description
+items-start	Align items to the top
+items-center	Center items vertically
+items-end	Align items to the bottom
+items-stretch	Stretch items to fill height (default)
+items-baseline	Align items by their text baseline
+Example: Center Items Vertically -->
+<!-- 
+<div class="flex items-center bg-gray-300 h-40">
+  <div class="bg-red-500 p-4">Item 1</div>
+  <div class="bg-blue-500 p-4">Item 2</div>
+</div>
+ The h-40 class gives the container height so you can see the vertical centering. -->
+
+<!-- 
+ 4. Controlling Item Growth and Shrink (flex-*)
+You can control how much each flex item grows or shrinks.
+Class	Description
+flex-1	Item takes up all available space
+flex-auto	Grow and shrink automatically
+flex-initial	Default size, but can shrink if needed
+flex-none	Fixed size, no grow or shrink
+Example: Making One Item Grow -->
+<!-- <div class="flex bg-gray-300 p-4">
+  <div class="bg-red-500 p-4 flex-none">Item 1</div>
+  <div class="bg-blue-500 p-4">Item 2</div>
+  <div class="bg-green-500 p-4">Item 3</div>
+</div> -->
+
+<!-- 5. Wrapping Items (flex-wrap)
+By default, flex items stay in a single row. If they exceed the container width, they overflow.
+To fix this, use flex-wrap to wrap items onto new lines.
+
+Class	Description
+flex-wrap	Wraps items to next line if needed
+flex-nowrap	Prevents wrapping (default)
+flex-wrap-reverse	Wraps in reverse order -->
+
+<!-- <div class="flex flex-no-wrap bg-gray-300 p-4">
+  <div class="bg-red-500 p-4 w-1/3">Item 1</div>
+  <div class="bg-blue-500 p-4 w-1/3">Item 2</div>
+  <div class="bg-green-500 p-4 w-1/3">Item 3</div>
+  <div class="bg-yellow-500 p-4 w-1/3">Item 4</div>
+</div> -->
+
+
+ <!-- Responsive Flexbox Utilities
+Tailwind allows you to make flex properties responsive using breakpoints.
+<div class="flex flex-col md:flex-row lg:flex-col">
+    <div class="bg-red-500 w-[400px] p-4">Item 1</div>
+  <div class="bg-blue-500 w-[300px] p-4">Item 2</div>
+</div>
+
+Summary: Important Tailwind Flex Classes
+Class	Description
+flex	Enables flexbox
+flex-row / flex-col	Controls item direction
+justify-*	Aligns items horizontally
+items-*	Aligns items vertically
+flex-wrap	Allows items to wrap
+flex-1 / flex-none	Controls item growth
+self-*	Aligns a specific item
+md:flex-row	Makes flex responsive -->
+
+ <!-- Grid Utilities
+ CSS Grid is excellent for creating complex layouts. -->
+ <!-- -<div class="grid grid-cols-3 gap-4 p-4">
+     <div class="bg-yellow-300 p-4">Grid Item 1</div>
+  <div class="bg-purple-300 p-4">Grid Item 2</div>
+  <div class="bg-pink-300 p-4">Grid Item 3</div>
+ </div>
+ 
+•	grid enables grid layout.
+	•	grid-cols-3 creates three equal-width columns.
+	•	gap-4 adds consistent spacing between grid items.
+
+    Tailwind CSS Grid Utility Classes
+Tailwind CSS provides powerful and flexible Grid utilities to help create responsive layouts with minimal effort. The grid system allows elements to be aligned, distributed, and organized in rows and columns efficiently.
+
+
+1. Enabling Grid (grid)
+To use CSS Grid, apply the grid class to a container.
+
+2. Defining the Number of Columns (grid-cols-*)
+Tailwind provides grid-cols-* classes to specify the number of columns.
+
+Class	Description
+grid-cols-1	1 column
+grid-cols-2	2 columns
+grid-cols-3	3 columns
+grid-cols-4	4 columns
+grid-cols-5	5 columns
+grid-cols-6	6 columns
+grid-cols-12	12 columns
+<div class="grid grid-cols-2 gap-4">
+  <div class="bg-red-500 p-4">1</div>
+  <div class="bg-blue-500 p-4">2</div>
+  <div class="bg-green-500 p-4">3</div>
+  <div class="bg-yellow-500 p-4">4</div>
+</div> -->
+<!-- 
+3. Controlling Rows (grid-rows-*)
+You can also define rows using grid-rows-*.
+Class	Description
+grid-rows-1	1 row
+grid-rows-2	2 rows
+grid-rows-3	3 rows
+grid-rows-4	4 rows
+
+<div class="grid grid-rows-2 grid-cols-3 gap-4">
+  <div class="bg-red-500 p-4">1</div>
+  <div class="bg-blue-500 p-4">2</div>
+  <div class="bg-green-500 p-4">3</div>
+  <div class="bg-yellow-500 p-4">4</div>
+  <div class="bg-purple-500 p-4">5</div>
+  <div class="bg-pink-500 p-4">6</div>
+</div> -->
+
+<!-- 4. Spanning Columns (col-span-*)
+You can make items span multiple columns using col-span-*.
+
+Class	Description
+col-span-1	Takes 1 column
+col-span-2	Takes 2 columns
+col-span-3	Takes 3 columns
+col-span-full	Takes all columns
+
+<div class="grid grid-cols-3 gap-4">
+  <div class="bg-red-500 p-4 col-span-2">Span 2 Columns</div>
+  <div class="bg-blue-500 p-4">1</div>
+  <div class="bg-green-500 p-4 col-span-3">Span 3 Columns</div>
+</div> -->
+
+
+<!-- 5. Spanning Rows (row-span-*)
+You can also make elements span multiple rows.
+
+Class	Description
+row-span-1	Takes 1 row
+row-span-2	Takes 2 rows
+row-span-3	Takes 3 rows
+row-span-full	Takes all rows -->
+<!-- 
+Example: Row Spanning
+
+<div class="grid grid-cols-3 grid-rows-2 gap-4">
+  <div class="bg-red-500 p-4 row-span-2">Span 2 Rows</div>
+  <div class="bg-blue-500 p-4">1</div>
+  <div class="bg-green-500 p-4">2</div>
+  <div class="bg-yellow-500 p-4">3</div>
+  <div class="bg-purple-500 p-4">4</div>
+</div> -->
+
+<!-- 7. Aligning Items (place-items-, place-content-)
+7.1 Align Items Vertically and Horizontally (place-items-*)
+Class	Description
+place-items-start	Aligns items to top left
+place-items-center	Centers items in the grid
+place-items-end	Aligns items to bottom right -->
+
+<!-- <div class="grid place-items-center h-40 bg-gray-200">
+  <div class="bg-red-500 p-4">Centered Item</div>
+</div> -->
+
+<!-- <div class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+    <div class="bg-red-500 p-4">1</div>
+  <div class="bg-blue-500 p-4">2</div>
+  <div class="bg-green-500 p-4">3</div>
+  <div class="bg-yellow-500 p-4">4</div>
+</div> -->
+
+ <!-- Pseudo Classes
+ <button class="bg-red-500 text-white p-2 cursor-pointer hover:bg-red-300 hover:text-black">click me</button> -->
+
+ <!-- Responsiveness in Tailwind CSS
+Tailwind CSS provides a mobile-first approach to responsiveness, meaning that styles apply to small screens by default and are overridden for larger screens using breakpoints.
+
+1. Tailwind’s Responsive Breakpoints
+Tailwind uses the following breakpoints to apply styles at different screen sizes:
+
+Breakpoint	Prefix	Min Width
+default (0px - 640px)
+sm (Small)	sm:	640px
+md (Medium)	md:	768px
+lg (Large)	lg:	1024px
+xl (Extra Large)	xl:	1280px
+2xl (2X Large)	2xl:	1536px -->
+
+<p class="text-base sm-text-lg md:text-xl lg:text-2xl xl:text-3xl">
+   Responsive Text
+</p>
+
+
+
+</body>
+</html>

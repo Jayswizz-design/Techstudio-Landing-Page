@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snap Landing</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Navbar -->
+  <header>
+    <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      
+      <!-- Logo -->
+      <div class="text-2xl font-extrabold">snap</div>
+
+      <!-- Nav Links -->
+      <ul class="hidden md:flex items-center space-x-8 text-gray-600">
+        
+        <!-- Features Dropdown -->
+        <li class="relative group">
+          <button class="flex items-center space-x-1 hover:text-black">
+            <span>Features</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+
+
+        <!-- Company Dropdown -->
+        <li class="relative group">
+          <button class="flex items-center space-x-1 hover:text-black">
+            <span>Company</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          
+
+        <!-- Other links -->
+        <li><a href="#" class="hover:text-black">Careers</a></li>
+        <li><a href="#" class="hover:text-black">About</a></li>
+      </ul>
+
+      <!-- Auth Buttons -->
+      <div class="hidden md:flex items-center space-x-4">
+        <a href="#" class="text-gray-600 hover:text-black">Login</a>
+        <a href="#" class="px-4 py-2 border rounded-lg border-gray-400 hover:border-black">
+          Register
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button class="md:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section (same as before) -->
+  <section class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between px-6 py-16 gap-12">
+    
+    <!-- Left Content -->
+    <div class="flex-1 space-y-6">
+      <h1 class="text-5xl font-extrabold leading-tight">
+        Make <br> <span class="text-black">remote work</span>
+      </h1>
+      <p class="text-gray-600 leading-relaxed max-w-md">
+        Get your team in sync, no matter your location. Streamline processes,
+        create team rituals, and watch productivity soar.
+      </p>
+      <a href="#"
+         class="inline-block bg-black text-white px-6 py-3 rounded-lg shadow hover:bg-gray-800 transition">
+        Learn more
+      </a>
+
+      <!-- Clients Logos -->
+      <div class="flex items-center gap-8 pt-8">
+        <img src="./images/client-databiz.svg" alt="Databiz" class="h-6">
+        <img src="./images/client-audiophile.svg" alt="Audiophile" class="h-6">
+        <img src="./images/client-meet.svg" alt="Meet" class="h-6">
+        <img src="./images/client-maker.svg" alt="Maker" class="h-6">
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="flex-1">
+      <img src="./images/image-hero-desktop.png" alt="Hero Illustration" class="w-full object-cover">
+    </div>
+  </section>
+
+</body>
+</html>
